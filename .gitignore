@@ -1,0 +1,6 @@
+# 不要提交任何凭据/密钥
+*.exp
+*cookie*
+*.key
+*password*
+.DS_Store
